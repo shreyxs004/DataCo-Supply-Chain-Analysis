@@ -13,7 +13,15 @@ An end-to-end data analysis project exploring **180,519 order line items** acros
 - **BI & Visualization:** Power BI Desktop (DAX, Star Schema, Conditional Formatting)
 
 ## Dashboard Preview
-![Executive Overview](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/Executive_overview.png)
-![Logistics SLA](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/Shipping%26Logistics.png)
-![Product Profitability](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/Profit%26Loss.png)
-![Customer RFM & Fraud](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/Customer_Segemention_RFM.png)
+
+### Executive Overview
+![Executive Overview](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/power_bi/Executive_overview.png)
+
+### Logistics SLA
+![Logistics SLA](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/power_bi/Shipping%26Logistics.png)
+
+### Products Profitability & Loss
+![Product Profitability](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/power_bi/Profit%26Loss.png)
+
+### RFM Customer Segment
+![Customer RFM & Fraud](https://github.com/shreyxs004/DataCo-Supply-Chain-Analysis/blob/main/power_bi/Customer_Segemention_RFM.png)
